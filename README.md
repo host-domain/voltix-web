@@ -1,4 +1,5 @@
-<!-- later wil be added for secure sensitiv --># Voltix
+<!-- later wil be added for secure sensitiv -->
+# Voltix
 
 A web dashboard that shows sensor output from Arduino and ESP32 as charts.
 
